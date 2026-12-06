@@ -1,0 +1,20 @@
+{
+  "name": "saneyaml",
+  "package": "saneyaml",
+  "version": "1.0.0",
+  "title": "مكتبة saneyaml — مكتبة saneyaml للغة APL للغة APL",
+  "description": "مكتبة saneyaml للغة APL. كلمات عربية للغة APL تلف حزمة saneyaml.",
+  "entry": "saneyaml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "saneyaml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "saneyaml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-saneyaml"
+}
